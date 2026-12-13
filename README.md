@@ -1,7 +1,7 @@
 
 <div align="center">
-  
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=0E75B6&center=true&vCenter=true&width=435&lines=Halo+%F0%9F%91%8B%2C+Saya+Richard+Rizky+Wowor;Selamat+Datang+di+GitHub+Saya!;Terus+Belajar+%26+Berkarya+%F0%9F%9A%80)
+
+  ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=800&height=100&lines=👋+Selamat+Datang+di+GitHub+Saya!;Saya+Richard+Rizky+Wowor;Terus+Belajar+%26+Berkarya)
 
   <h3>🌱 Pemula yang sedang menjelajahi Web, Web3, Kripto, Pengembangan Bot Discord & Berbagai Hal Lainnya</h3>
   
