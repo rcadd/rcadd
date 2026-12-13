@@ -27,11 +27,7 @@
 - ☕ Terus belajar dan memahami berbagai hal baik itu hal baru ataupun hal yang sudah dijalanin.
 - 🤖 Melakukan dan Mengembangkan bot Discord menggunakan JavaScript.
 
-📫 **Hubungi saya:**
-[Instagram](https://instagram.com/rcaddd_) | [WhatsApp](https://wa.me/6285136393252)|
-[Discord](https://discord.com/users/rcadd) |
-[Twitter] (https://Twitter.com/rcaddd_)
-
+📫 **Hubungi saya disini:** [Instagram](https://instagram.com/rcaddd_) | [WhatsApp](https://wa.me/6285136393252) | [Discord](https://discord.com/users/rcadd) | [Twitter](https://twitter.com/rcaddd_)
 ---
 
 ### 🌐 Terhubung dengan Saya
