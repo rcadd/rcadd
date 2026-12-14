@@ -74,7 +74,7 @@
 <p align="center">
   <b>Ingin mengenal latar belakang, pengalaman, dan kemampuan saya lebih lanjut?</b>
   <br><br>
-  <a href="./assets/CV-Richard-Rizky-Wowor.pdf">
+  <a href="./assets/CV_RICHARD_RIZKY_W_20261213_061419_0000.pdf">
     <img src="https://img.shields.io/badge/Lihat_Curriculum_Vitae-0E75B6?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Lihat CV">
   </a>
 </p>
