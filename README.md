@@ -13,11 +13,12 @@
 
 ### 🛤️ Perjalanan Saya
 
+- 🎓 **2021 - 2024** → Menyelesaikan Pendidikan SMK di SMK VOCTECH 1 Tangerang (Jurusan Multimedia).
 - 🎮 **2021 - 2022** → Mulai terlibat dalam komunitas Developer & Coders Game Group di GTPS Private Server (Growtopia Private Server).
 - 🖨️ **2023** → Mengikuti praktik kerja lapangan di CV Seroja Printing pada bidang produksi percetakan.
 - 📦 **2024 - 2025** → Bekerja sebagai Operator Gudang di SiCepat Ekspres.
 - 👨‍💻 **2024 - 2025** → Pernah menjadi Admin Telegram di komunitas Crypto Airdrop dan Airdrop IDN.
-- 🛡️ **2025 - 2026** → Menjadi Moderator dan Admin Discord di ForU AI Company.
+- 🛡️ **2025 - 2026** → Menjadi Admin dan Moderator Discord di ForU AI Company.
 
 ---
 
@@ -41,7 +42,7 @@
       <h3>🤖 Discord Bot Development</h3>
       Pengembangan dan eksplorasi bot Discord menggunakan JavaScript.
       <br><br>
-      <strong>Fokus:</strong> JavaScript, Discord Bot
+      <strong>Fokus:</strong> JavaScript, Py, Discord Bot
     </td>
     <td width="50%" valign="top">
       <h3>🌐 Web Development</h3>
@@ -55,7 +56,7 @@
       <h3>👥 Community Management</h3>
       Pengalaman mengelola komunitas, moderasi, dan interaksi anggota.
       <br><br>
-      <strong>Fokus:</strong> Moderation, Community
+      <strong>Fokus:</strong> Admin, Moderation, Community
     </td>
     <td width="50%" valign="top">
       <h3>🔗 Web3 & Crypto</h3>
